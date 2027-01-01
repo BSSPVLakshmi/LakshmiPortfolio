@@ -2,7 +2,7 @@
 const projects = [
   {
     title: "AI Study Assistant",
-    image: "public/images/AiStudy.png",
+    image: "/images/AiStudy.png",
     description:"An AI-powered learning platform that enables students to upload PDFs, website URLs, and YouTube links and ask questions based on the provided content using Retrieval-Augmented Generation (RAG). It also includes an AI Quiz Generator that creates quizzes  and an Educational Chatbot that answers education-related questions to support students learning.",
     technologies: [
       "React.js",
@@ -18,7 +18,7 @@ const projects = [
 
   {
     title: "AP EAPCET College Predictor",
-    image: "public/images/college-predictor.jpeg",
+    image: "/images/college-predictor.jpeg",
     description:
       "A machine learning-based application that predicts suitable engineering colleges based on rank, category, gender, and preferred branch using previous-year cutoff data.",
     technologies: [
