@@ -2,7 +2,7 @@
 const projects = [
   {
     title: "AI Study Assistant",
-    image: "/images/AiStudy.png",
+    image: "/images/AiStudy.jpeg",
     description:"An AI-powered learning platform that enables students to upload PDFs, website URLs, and YouTube links and ask questions based on the provided content using Retrieval-Augmented Generation (RAG). It also includes an AI Quiz Generator that creates quizzes  and an Educational Chatbot that answers education-related questions to support students learning.",
     technologies: [
       "React.js",
