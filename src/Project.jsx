@@ -59,8 +59,8 @@ const projects = [
       "Express.js",
       "MongoDB"
     ],
-    github: "YOUR_GITHUB_LINK",
-    demo: "YOUR_LIVE_DEMO_LINK"
+    github: "https://github.com/BSSPVLakshmi/Flight-Finder",
+    
   },
 
   
